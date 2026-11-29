@@ -19,6 +19,8 @@ Je publie ici mes labs et mes writeups : pentest, reverse engineering, analyse d
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/C++%20(JNI)-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 **Outils de sécurité**
 
@@ -64,6 +66,9 @@ Je publie ici mes labs et mes writeups : pentest, reverse engineering, analyse d
 
 | Projet | Description | Stack |
 |---|---|---|
+| [**JNI et protection anti-debug**](https://github.com/med-pwd/android-jni-anti-debug) | Code natif C++ appelé via JNI, avec une détection de debugger côté natif | Java, C++, NDK |
+| [**Gestion d'étudiants Android + PHP**](https://github.com/med-pwd/android-php-student-crud) | CRUD complet : app Android connectée à des web services PHP et une base MySQL | Java, Volley, Gson, PHP, MySQL |
+| [**Notes avec Room et MVVM**](https://github.com/med-pwd/android-room-mvvm-notes) | Persistance avec Room, architecture MVVM (ViewModel, Repository, DAO) | Java, Room, Jetpack |
 | [**Stockage de données Android**](https://github.com/med-pwd/android-data-storage) | SharedPreferences classiques et chiffrées, fichiers internes et externes, cache, sérialisation JSON | Java, Kotlin |
 | [**MVVM avec ViewModel et LiveData**](https://github.com/med-pwd/android-mvvm-livedata) | Compteur basé sur un ViewModel et LiveData (architecture MVVM) | Kotlin, Jetpack |
 | [**Navigation Drawer et Fragments**](https://github.com/med-pwd/android-navigation-drawer) | Navigation multi-écrans avec fragments | Kotlin |
